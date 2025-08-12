@@ -1,0 +1,20 @@
+{
+  "item.applemod.coin": "コイン",
+  "item.applemod.apple_pie": "リンゴパイ",
+  "item.applemod.noise": "ノイズ",
+  "item.applemod.music_disc_day_break_frontline": "レコード",
+  "item.applemod.runo_spawn_egg": "ルノのスポーンエッグ",
+  "item.applemod.neptune_spear": "ネプトゥヌスの槍",
+  "block.applemod.light_lamp": "ライトランプ",
+  "block.applemod.jumping_block": "ジャンピングブロック",
+  "block.applemod.diamond_creator": "ダイヤモンド生成機",
+  "entity.applemod.runo": "Runo",
+  "itemGroup.applemod_tab": "Apple Mod タブ",
+  "item.applemod.block_property_checking_item.tooltip": "このアイテムは使用時にブロックのプロパティをチェックします。",
+  "item.applemod.noise.tooltip": "この武器を連続で倒し続けると、攻撃力、攻撃速度、移動速度が上昇します。\nただし、攻撃を外すと効果がリセットされます。",
+  "item.applemod.music_disc_day_break_frontline.desc": "Orangestar - Daybreak Frontline",
+  "sounds.applemod.clap": "Clap",
+
+  "container.diamond_creator.no_xp": "経験値が足りません: %s",
+  "container.diamond_creator.output_full": "引き出しが満タンです: %s"
+}

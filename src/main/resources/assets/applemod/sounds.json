@@ -1,0 +1,16 @@
+{
+  "clap": {
+    "subtitles": "sounds.applemod.clap",
+    "sounds": [
+      "applemod:clap"
+    ]
+  },
+  "day_break_frontline": {
+    "sounds": [
+      {
+        "name": "applemod:day_break_frontline",
+        "stream": true
+      }
+    ]
+  }
+}

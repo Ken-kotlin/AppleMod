@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "applemod:block/diamond_creator_bottom",
+    "east": "applemod:block/diamond_creator_side",
+    "north": "applemod:block/diamond_creator_side",
+    "south": "applemod:block/diamond_creator_side",
+    "particle": "applemod:block/diamond_creator_side",
+    "up": "applemod:block/diamond_creator_top",
+    "west": "applemod:block/diamond_creator_side"
+  }
+}

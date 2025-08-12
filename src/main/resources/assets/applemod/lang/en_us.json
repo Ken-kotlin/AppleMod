@@ -1,0 +1,21 @@
+{
+  "item.applemod.coin": "Coin",
+  "item.applemod.apple_pie": "Apple Pie",
+  "item.applemod.noise": "Noise",
+  "item.applemod.music_disc_day_break_frontline": "Music Disc",
+  "item.applemod.runo_spawn_egg": "Runo Spawn Egg",
+  "item.applemod.neptune_spear": "Neptune's Spear",
+  "block.applemod.light_lamp": "Light Lamp",
+  "block.applemod.jumping_block": "Jumping Block",
+  "block.applemod.diamond_creator": "Diamond Creator",
+  "itemGroup.applemod_tab": "Apple Mod Tab",
+  "entity.applemod.runo": "Runo",
+  "item.applemod.block_property_checking_item.tooltip": "This item checks block properties when used.",
+  "item.applemod.noise.tooltip": "If you keep defeating this weapon in succession, your attack power, attack speed, and movement speed will increase.\nHowever, if you miss an attack, the effect will reset.",
+  "item.applemod.music_disc_day_break_frontline.desc": "Orangestar - Daybreak Frontline",
+  "sounds.applemod.clap": "Clap",
+
+  "container.diamond_creator.no_xp": "Not enough experience points: %s",
+  "container.diamond_creator.output_full": "Output is full"
+
+}
